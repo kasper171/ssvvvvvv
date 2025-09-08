@@ -1,0 +1,32 @@
+{
+  "name": "tropa-do-desarme-bot",
+  "version": "1.0.0",
+  "description": "Gerencie sua conta do Discord com facilidade usando este bot multiusuário.",
+  "main": "desarme.js",
+  "scripts": {
+    "start": "concurrently \"node desarme.js\" \"cd backup-api && call venv\\Scripts\\activate && python src/main.py\"",
+    "dev": "node desarme.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "selfbot",
+    "multiuser"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "@snazzah/davey": "^0.1.6",
+    "adm-zip": "^0.5.16",
+    "axios": "^1.11.0",
+    "concurrently": "^9.2.1",
+    "discord.js": "^14.21.0",
+    "discord.js-selfbot-v13": "^3.7.0",
+    "dotenv": "^17.2.1",
+    "mongodb": "^6.19.0",
+    "sqlite3": "^5.1.7",
+    "undici": "^5.8.0"
+  }
+}
